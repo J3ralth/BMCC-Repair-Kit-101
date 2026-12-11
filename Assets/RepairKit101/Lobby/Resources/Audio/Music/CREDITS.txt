@@ -1,0 +1,4 @@
+lobby.ogg - "Exploring Town" by Spring Spring (Julie Damsgaard), CC0 - https://opengameart.org/content/exploring-town
+boss.ogg  - "Boss Fight 2" by ansimuz (Luis Zuno), CC0 - https://opengameart.org/content/boss-fight-2
+Sound effects and win jingle - Kenney (kenney.nl), CC0
+Font - Pixelify Sans, SIL Open Font License 1.1

@@ -1,0 +1,836 @@
+{
+ "width": 34,
+ "height": 29,
+ "rows": [
+  "##################################",
+  "#CCCCCCCCCCC#PPPPPPPPPPPPPPP######",
+  "#CCCCCCCCCCC#PPPPPPPPPPPPPPP######",
+  "#...........#,,,,,,,,,,,,,,,######",
+  "#...........#,,,,,,,,,,,,,,,######",
+  "#...........#,,,,,,,,,,,,,,,######",
+  "#...........#,,,,,,,,,,,,,,,######",
+  "#...........#,,,,,,,,,,,,,,,######",
+  "#...........#####,,###############",
+  "#...........CCCCC,,CCCCCCCCCCCCCC#",
+  "#...........CCCCC,,CCCCCCCCCCCCCC#",
+  "#...........................uuuuu#",
+  "#................................#",
+  "#...........................ddddd#",
+  "#.............####################",
+  "#.............#GGGGGGGGG##########",
+  "#.............#GGGGGGGGG##########",
+  "#.............;;;;;;;;;;##########",
+  "#.............;;;;;;;;;;##########",
+  "#.............#;;;;;;;;;##########",
+  "#####...##########################",
+  "BBBBBpppBBBBBBBBBBBBBBBBBBBBBBBBBB",
+  "BBBBBpppBBBBBBBBBBBBBBBBBBBBBBBBBB",
+  "gggggpppgggggggggggggggggggggggggg",
+  "gggggpppgggggggggggggggggggggggggg",
+  "gggggpppgggggggggggggggggggggggggg",
+  "gggggpppgggggggggggggggggggggggggg",
+  "gggggpppgggggggggggggggggggggggggg",
+  "gggggpppgggggggggggggggggggggggggg"
+ ],
+ "legend": [
+  {
+   "ch": "#",
+   "tile": "wall_top",
+   "solid": true,
+   "face": false
+  },
+  {
+   "ch": "C",
+   "tile": "wall_cream",
+   "solid": true,
+   "face": true
+  },
+  {
+   "ch": "P",
+   "tile": "wall_wood",
+   "solid": true,
+   "face": true
+  },
+  {
+   "ch": "G",
+   "tile": "wall_beige",
+   "solid": true,
+   "face": true
+  },
+  {
+   "ch": "B",
+   "tile": "wall_brick",
+   "solid": true,
+   "face": true
+  },
+  {
+   "ch": ".",
+   "tile": "floor_lobby",
+   "solid": false,
+   "face": false
+  },
+  {
+   "ch": ",",
+   "tile": "floor_wood",
+   "solid": false,
+   "face": false
+  },
+  {
+   "ch": ";",
+   "tile": "floor_checker",
+   "solid": false,
+   "face": false
+  },
+  {
+   "ch": "u",
+   "tile": "stairs_up",
+   "solid": false,
+   "face": false
+  },
+  {
+   "ch": "d",
+   "tile": "stairs_down",
+   "solid": false,
+   "face": false
+  },
+  {
+   "ch": "g",
+   "tile": "grass",
+   "solid": false,
+   "face": false
+  },
+  {
+   "ch": "p",
+   "tile": "path",
+   "solid": false,
+   "face": false
+  }
+ ],
+ "props": [
+  {
+   "name": "Window_L1",
+   "sprite": "window_blinds",
+   "x": 3.5,
+   "row": 2,
+   "kind": "wall",
+   "colW": 0,
+   "colH": 0,
+   "dy": 0.45,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "CampusMap",
+   "sprite": "campus_map",
+   "x": 6.0,
+   "row": 2,
+   "kind": "wall",
+   "colW": 0,
+   "colH": 0,
+   "dy": 0.5,
+   "label": "",
+   "group": "Lobby"
+  },
+  {
+   "name": "Window_L2",
+   "sprite": "window_blinds",
+   "x": 8.5,
+   "row": 2,
+   "kind": "wall",
+   "colW": 0,
+   "colH": 0,
+   "dy": 0.45,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "Lockers_L",
+   "sprite": "lockers_a",
+   "x": 1.75,
+   "row": 4,
+   "kind": "prop",
+   "colW": 1.3,
+   "colH": 0.8,
+   "dy": 0,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "Lockers_R",
+   "sprite": "lockers_b",
+   "x": 10.25,
+   "row": 4,
+   "kind": "prop",
+   "colW": 1.3,
+   "colH": 0.8,
+   "dy": 0,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "LobbySign",
+   "sprite": "program_stand",
+   "x": 5.5,
+   "row": 5,
+   "kind": "prop",
+   "colW": 0.9,
+   "colH": 0.5,
+   "dy": 0,
+   "label": "LOBBY",
+   "group": "Lobby"
+  },
+  {
+   "name": "LobbyRug",
+   "sprite": "rug_red",
+   "x": 5.5,
+   "row": 7,
+   "kind": "floor",
+   "colW": 0,
+   "colH": 0,
+   "dy": 0,
+   "label": "",
+   "group": "Lobby"
+  },
+  {
+   "name": "InfoDesk",
+   "sprite": "counter_wood",
+   "x": 5.5,
+   "row": 9,
+   "kind": "prop",
+   "colW": 4.6,
+   "colH": 1.0,
+   "dy": 0,
+   "label": "INFO",
+   "group": "Lobby"
+  },
+  {
+   "name": "Clock",
+   "sprite": "clock",
+   "x": 20.75,
+   "row": 1,
+   "kind": "wall",
+   "colW": 0,
+   "colH": 0,
+   "dy": 0.15,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "Bench_1",
+   "sprite": "bench_wood",
+   "x": 2.0,
+   "row": 13,
+   "kind": "prop",
+   "colW": 1.4,
+   "colH": 0.6,
+   "dy": 0,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "Bench_2",
+   "sprite": "bench_wood",
+   "x": 2.0,
+   "row": 16,
+   "kind": "prop",
+   "colW": 1.4,
+   "colH": 0.6,
+   "dy": 0,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "Plant_1",
+   "sprite": "plant_tall",
+   "x": 1.5,
+   "row": 19,
+   "kind": "prop",
+   "colW": 0.6,
+   "colH": 0.4,
+   "dy": 0,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "Plant_2",
+   "sprite": "plant_red",
+   "x": 10.5,
+   "row": 19,
+   "kind": "prop",
+   "colW": 0.6,
+   "colH": 0.4,
+   "dy": 0,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "Trash",
+   "sprite": "trash_can",
+   "x": 11.5,
+   "row": 19,
+   "kind": "prop",
+   "colW": 0.35,
+   "colH": 0.3,
+   "dy": 0,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "EntranceRunner",
+   "sprite": "rug_runner",
+   "x": 6.5,
+   "row": 19,
+   "kind": "floor",
+   "colW": 0,
+   "colH": 0,
+   "dy": 0,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "Plant_3",
+   "sprite": "plant_big",
+   "x": 11.5,
+   "row": 4,
+   "kind": "prop",
+   "colW": 0.6,
+   "colH": 0.4,
+   "dy": 0,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "Plant_Corr",
+   "sprite": "plant_flowers",
+   "x": 13.5,
+   "row": 11,
+   "kind": "prop",
+   "colW": 0.6,
+   "colH": 0.4,
+   "dy": 0,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "Window_P1",
+   "sprite": "window_wide",
+   "x": 16.0,
+   "row": 2,
+   "kind": "wall",
+   "colW": 0,
+   "colH": 0,
+   "dy": 0.3,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "Window_P2",
+   "sprite": "window_big",
+   "x": 25.5,
+   "row": 2,
+   "kind": "wall",
+   "colW": 0,
+   "colH": 0,
+   "dy": 0.25,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "GuideDesk",
+   "sprite": "table_red",
+   "x": 14.5,
+   "row": 5,
+   "kind": "prop",
+   "colW": 1.4,
+   "colH": 0.6,
+   "dy": 0,
+   "label": "",
+   "group": "ProgramRoom"
+  },
+  {
+   "name": "Program1",
+   "sprite": "program_stand",
+   "x": 19.5,
+   "row": 4,
+   "kind": "prop",
+   "colW": 0.9,
+   "colH": 0.5,
+   "dy": 0,
+   "label": "",
+   "group": "ProgramRoom"
+  },
+  {
+   "name": "Program2",
+   "sprite": "program_stand_r",
+   "x": 24.5,
+   "row": 4,
+   "kind": "prop",
+   "colW": 0.9,
+   "colH": 0.5,
+   "dy": 0,
+   "label": "",
+   "group": "ProgramRoom"
+  },
+  {
+   "name": "Program3",
+   "sprite": "program_stand_r",
+   "x": 24.5,
+   "row": 7,
+   "kind": "prop",
+   "colW": 0.9,
+   "colH": 0.5,
+   "dy": 0,
+   "label": "",
+   "group": "ProgramRoom"
+  },
+  {
+   "name": "Plant_P1",
+   "sprite": "plant_pot",
+   "x": 13.5,
+   "row": 3,
+   "kind": "prop",
+   "colW": 0.5,
+   "colH": 0.4,
+   "dy": 0,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "Plant_P2",
+   "sprite": "plant_pot",
+   "x": 27.5,
+   "row": 3,
+   "kind": "prop",
+   "colW": 0.5,
+   "colH": 0.4,
+   "dy": 0,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "Chair_1",
+   "sprite": "chair",
+   "x": 19.0,
+   "row": 6,
+   "kind": "prop",
+   "colW": 0.5,
+   "colH": 0.4,
+   "dy": 0,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "Chair_2",
+   "sprite": "chair",
+   "x": 20.0,
+   "row": 6,
+   "kind": "prop",
+   "colW": 0.5,
+   "colH": 0.4,
+   "dy": 0,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "Chair_3",
+   "sprite": "chair",
+   "x": 22.0,
+   "row": 6,
+   "kind": "prop",
+   "colW": 0.5,
+   "colH": 0.4,
+   "dy": 0,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "Chair_4",
+   "sprite": "chair",
+   "x": 23.0,
+   "row": 6,
+   "kind": "prop",
+   "colW": 0.5,
+   "colH": 0.4,
+   "dy": 0,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "Chalkboard",
+   "sprite": "chalkboard",
+   "x": 20.0,
+   "row": 16,
+   "kind": "wall",
+   "colW": 0,
+   "colH": 0,
+   "dy": 0.35,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "TaskDesk",
+   "sprite": "desk_grey",
+   "x": 20.0,
+   "row": 18,
+   "kind": "prop",
+   "colW": 1.9,
+   "colH": 0.8,
+   "dy": 0,
+   "label": "",
+   "group": "MinigameRoom"
+  },
+  {
+   "name": "Shelf_M",
+   "sprite": "bookshelf",
+   "x": 23.4,
+   "row": 17,
+   "kind": "prop",
+   "colW": 0.6,
+   "colH": 0.5,
+   "dy": 0,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "Plant_M",
+   "sprite": "plant_pot",
+   "x": 15.5,
+   "row": 19,
+   "kind": "prop",
+   "colW": 0.5,
+   "colH": 0.4,
+   "dy": 0,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "MinigameMat",
+   "sprite": "mat_green",
+   "x": 17.0,
+   "row": 19,
+   "kind": "floor",
+   "colW": 0,
+   "colH": 0,
+   "dy": 0,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "EntranceDoor",
+   "sprite": "entrance_door",
+   "x": 6.5,
+   "row": 22,
+   "kind": "wall",
+   "colW": 0,
+   "colH": 0,
+   "dy": 0,
+   "label": "",
+   "group": "Decor"
+  },
+  {
+   "name": "Tree_1",
+   "sprite": "tree_a",
+   "x": 1.5,
+   "row": 27,
+   "kind": "prop",
+   "colW": 0.8,
+   "colH": 0.6,
+   "dy": 0,
+   "label": "",
+   "group": "Outside"
+  },
+  {
+   "name": "Tree_2",
+   "sprite": "tree_b",
+   "x": 11.0,
+   "row": 28,
+   "kind": "prop",
+   "colW": 0.8,
+   "colH": 0.6,
+   "dy": 0,
+   "label": "",
+   "group": "Outside"
+  },
+  {
+   "name": "Tree_3",
+   "sprite": "tree_a",
+   "x": 20.0,
+   "row": 27,
+   "kind": "prop",
+   "colW": 0.8,
+   "colH": 0.6,
+   "dy": 0,
+   "label": "",
+   "group": "Outside"
+  },
+  {
+   "name": "Tree_4",
+   "sprite": "tree_b",
+   "x": 29.0,
+   "row": 28,
+   "kind": "prop",
+   "colW": 0.8,
+   "colH": 0.6,
+   "dy": 0,
+   "label": "",
+   "group": "Outside"
+  },
+  {
+   "name": "Bush_1",
+   "sprite": "bush_a",
+   "x": 3.5,
+   "row": 23,
+   "kind": "prop",
+   "colW": 0.6,
+   "colH": 0.4,
+   "dy": 0,
+   "label": "",
+   "group": "Outside"
+  },
+  {
+   "name": "Bush_2",
+   "sprite": "bush_a",
+   "x": 9,
+   "row": 23,
+   "kind": "prop",
+   "colW": 0.6,
+   "colH": 0.4,
+   "dy": 0,
+   "label": "",
+   "group": "Outside"
+  },
+  {
+   "name": "Bush_3",
+   "sprite": "bush_a",
+   "x": 15,
+   "row": 23,
+   "kind": "prop",
+   "colW": 0.6,
+   "colH": 0.4,
+   "dy": 0,
+   "label": "",
+   "group": "Outside"
+  },
+  {
+   "name": "Bush_4",
+   "sprite": "bush_a",
+   "x": 25,
+   "row": 23,
+   "kind": "prop",
+   "colW": 0.6,
+   "colH": 0.4,
+   "dy": 0,
+   "label": "",
+   "group": "Outside"
+  },
+  {
+   "name": "Bush_5",
+   "sprite": "bush_a",
+   "x": 32,
+   "row": 23,
+   "kind": "prop",
+   "colW": 0.6,
+   "colH": 0.4,
+   "dy": 0,
+   "label": "",
+   "group": "Outside"
+  }
+ ],
+ "markers": [
+  {
+   "name": "PlayerSpawn",
+   "x": 6.5,
+   "row": 18,
+   "kind": "spawn",
+   "label": "",
+   "tint": "",
+   "npcName": "",
+   "dialogue": []
+  },
+  {
+   "name": "OpenHouseNPC",
+   "x": 14.5,
+   "row": 4,
+   "kind": "npc",
+   "label": "Open House",
+   "tint": "",
+   "npcName": "Open House",
+   "dialogue": [
+    "Welcome to BMCC! Are you interested in becoming a student here?",
+    "Our Admissions office organizes information sessions and campus tours for prospective students.",
+    "These events help you learn about our academic programs, campus resources and student opportunities.",
+    "Now that you know a little more about BMCC, let's test your knowledge!"
+   ],
+   "quiz": [
+    {
+     "question": "Which office organizes information sessions?",
+     "answers": [
+      "Library",
+      "Admissions",
+      "Financial Aid",
+      "Security"
+     ],
+     "correctAnswer": 1
+    },
+    {
+     "question": "Who are these information sessions for?",
+     "answers": [
+      "Professors",
+      "Graduated students",
+      "Prospective students",
+      "Security staff"
+     ],
+     "correctAnswer": 2
+    },
+    {
+     "question": "What activity helps prospective students explore BMCC?",
+     "answers": [
+      "Campus tours",
+      "Final exams",
+      "Job interviews",
+      "Sports competitions"
+     ],
+     "correctAnswer": 0
+    },
+    {
+     "question": "What can students learn about during Open House?",
+     "answers": [
+      "Only tuition prices",
+      "Only sports",
+      "Only transportation",
+      "Academic programs and campus resources"
+     ],
+     "correctAnswer": 3
+    },
+    {
+     "question": "Why should prospective students attend Open House?",
+     "answers": [
+      "To graduate",
+      "To learn more about BMCC",
+      "To take a final exam",
+      "To repair a robot"
+     ],
+     "correctAnswer": 1
+    }
+   ]
+  },
+  {
+   "name": "NPC1",
+   "x": 20.7,
+   "row": 4,
+   "kind": "npc",
+   "label": "npc1",
+   "npcName": "npc1",
+   "dialogue": [
+    "Hi! I am npc1."
+   ],
+   "tint": "#B8D8FF"
+  },
+  {
+   "name": "NPC2",
+   "x": 25.7,
+   "row": 4,
+   "kind": "npc",
+   "label": "npc2",
+   "npcName": "npc2",
+   "dialogue": [
+    "Hi! I am npc2."
+   ],
+   "tint": "#FFC8C8"
+  },
+  {
+   "name": "NPC3",
+   "x": 25.7,
+   "row": 7,
+   "kind": "npc",
+   "label": "npc3",
+   "npcName": "npc3",
+   "dialogue": [
+    "Hi! I am npc3."
+   ],
+   "tint": "#C8FFC8"
+  }
+ ],
+ "triggers": [
+  {
+   "name": "EntranceBlocker",
+   "x": 5,
+   "row": 20,
+   "w": 3,
+   "h": 1,
+   "kind": "blocker",
+   "target": "",
+   "label": ""
+  },
+  {
+   "name": "NPC1_Talk",
+   "x": 19.7,
+   "row": 5,
+   "w": 2,
+   "h": 3,
+   "kind": "interact",
+   "target": "",
+   "label": "[X] Talk"
+  },
+  {
+   "name": "NPC2_Talk",
+   "x": 24.7,
+   "row": 5,
+   "w": 2,
+   "h": 3,
+   "kind": "interact",
+   "target": "",
+   "label": "[X] Talk"
+  },
+  {
+   "name": "NPC3_Talk",
+   "x": 24.7,
+   "row": 8,
+   "w": 2,
+   "h": 3,
+   "kind": "interact",
+   "target": "",
+   "label": "[X] Talk"
+  },
+  {
+   "name": "StairsUp",
+   "x": 28,
+   "row": 11,
+   "w": 5,
+   "h": 1,
+   "kind": "stairs",
+   "target": "Library_4FL",
+   "label": "UP"
+  },
+  {
+   "name": "StairsDown",
+   "x": 28,
+   "row": 13,
+   "w": 5,
+   "h": 1,
+   "kind": "stairs",
+   "target": "",
+   "label": "DOWN"
+  },
+  {
+   "name": "OpenHouseNPC_Talk",
+   "x": 13,
+   "row": 5,
+   "w": 3,
+   "h": 3,
+   "kind": "interact",
+   "target": "",
+   "label": "[X] Talk"
+  },
+  {
+   "name": "Assignment_Zone",
+   "x": 18,
+   "row": 19,
+   "w": 4,
+   "h": 2,
+   "kind": "interact",
+   "target": "",
+   "label": "[X] Assignment"
+  }
+ ]
+}
