@@ -36,7 +36,16 @@ public static class UIFont
     // World labels (NPC names, [X] Talk) a bit bigger so they read well in the browser
     const float LabelScale = 1.35f;
 
-    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
+    // Runs on every scene load, including restarts (AfterSceneLoad only fires once per app launch)
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    static void Hook()
+    {
+        UnityEngine.SceneManagement.SceneManager.sceneLoaded -= OnSceneLoaded;
+        UnityEngine.SceneManagement.SceneManager.sceneLoaded += OnSceneLoaded;
+    }
+
+    static void OnSceneLoaded(UnityEngine.SceneManagement.Scene s, UnityEngine.SceneManagement.LoadSceneMode m) => ApplyToLabels();
+
     static void ApplyToLabels()
     {
         var f = Get();
